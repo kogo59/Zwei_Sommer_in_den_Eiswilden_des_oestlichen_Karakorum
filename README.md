@@ -1,6 +1,6 @@
 # Zwei Sommer in den Eiswilden des östlichen Karakorum
 
-<img align="right" height="200" src="https://github.com/kogo59/Der_Ruf_des_verschneiten_Hispar/blob/main/images/cover.jpg">
+<img align="right" height="200" src="https://github.com/kogo59/Zwei_Sommer_in_den_Eiswilden_des_oestlichen_Karakorum/blob/main/images/cover.jpg">
 
 This is a git repository of the source files for the translation to german of the book "TWO SUMMERS IN THE ICE-WILDS OF EASTERN KARAKORAM".
 
