@@ -161,7 +161,7 @@ kaschmirischen Handwerkern die tausend und einen kleinen Gegenstände in
 sachgemäßer und brauchbarer Ausführung zu erhalten, die für die Bequemlichkeit
 und das Wohlbefinden der Expeditionsteilnehmer unerläßlich sind.
 
-:::: {.wrap-70 .align-center .break-before .break-after }
+:::: {.wrap-70 .align-center .caption }
 ![Instrumentenkuli aus dem Saltoro-Tale.](Summer_024.jpg "Instrumentenkuli aus dem Saltoro-Tale."){#b024}
 ::::
 
@@ -278,7 +278,7 @@ und falls sich ein Paß zum Baltoro hinüber finden sollte, von dessen
 Vorhandensein uns berichtet worden war, diesen zu überschreiten, zum Baltoro
 hinabzusteigen und von dort zur Erforschung des Punmah-Gebietes hinaufzuziehen.
 
-:::: {.wrap-100 .align-center .break-before .break-after }
+:::: {.wrap-100 .align-center .caption }
 ![Unser Khansamah mit Kulis beim Eintritt in eine Kluft zwischen zwei Eisrücken auf dem Sher-pi-gang-Gletscher.<br /> <small>(Man beachte die beiden, welche ihre Stiefel ausgezogen haben und barfuß auf dem Eise gehen.)</small>](Summer_028.jpg "Unser Khansamah mit Kulis beim Eintritt in eine Kluft zwischen zwei Eisrücken auf dem Sher-pi-gang-Gletscher."){#b028}
 ::::
 

@@ -4,16 +4,16 @@
 
 | Abbildung | Gegenüber Seite |
 |------------------|---:|
-| [Schneewolke einer Lawine auf dem Bilaphond-Gletscher](ch001.xhtml#b000) | Titelbild |
-| [Instrumentenkuli aus dem Saltoro-Tal](ch003.xhtml#b024) | 24 |
-| [Unser Khansamah mit Kulis auf dem Sher-pi-gang-Gletscher](ch003.xhtml#b028) | 28 |
-| Stirnfläche eines Firnlagers mit senkrechter Streifung im Gumber-Tal | 32 |
-| Senkrechter Querschnitt durch ein Firnlager im Gumber-Tal, dessen wagerechte Schichtung zeigend | 32 |
-| Überschreitung des Saltoro-Flusses auf einem Zak | 34 |
-| Wazir Abdul Karim | 36 |
-| Lager auf einer Moräne des Tarim-Shehr-Gletschers | 38 |
-| Auf einem Felsblock im Kondus-Nala | 38 |
-| Teil der Oase Chino im Saltoro-Tal | 40 |
+| [Schneewolke einer Lawine auf dem Bilaphond-Gletscher.](ch001.xhtml#b000) | Titelbild |
+| [Instrumentenkuli aus dem Saltoro-Tal.](ch003.xhtml#b024) | 24 |
+| [Unser Khansamah mit Kulis auf dem Sher-pi-gang-Gletscher.](ch003.xhtml#b028) | 28 |
+| [Stirnfläche eines Firnlagers mit senkrechter Streifung im Gumber-Tal.](ch003.xhtml#b032) | 32 |
+| [Senkrechter Querschnitt durch ein Firnlager im Gumber-Tal, dessen wagerechte Schichtung zeigend.](ch003.xhtml#b032a) | 32 |
+| [Überschreitung des Saltoro-Flusses auf einem Zak.](ch003.xhtml#b034) | 34 |
+| [Wazir Abdul Karim.](ch003.xhtml#b036)  | 36 |
+| [Lager auf einer Moräne des Tarim-Shehr-Gletschers.](ch003.xhtml#b038) | 38 |
+| [Auf einem Felsblock im Kondus-Nala.](ch003.xhtml#b038a) | 38 |
+| [Teil der Oase Chino im Saltoro-Tal.](ch003.xhtml#b040)  | 40 |
 | Saltoro-Tal und Oase Hulde | 46 |
 | Saltoro-Tal mit abwechselnden Schuttkegeln | 48 |
 | Durch Erosion entstandene Gebilde an einer Felswand im Saltoro-Tal | 50 |

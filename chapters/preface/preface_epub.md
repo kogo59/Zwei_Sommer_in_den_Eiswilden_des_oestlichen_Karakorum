@@ -2,7 +2,7 @@
 <br /> <br /> <br /> <br /> <br /> <br /> <br /> <br />ZWEI SOMMER IN DEN EISWILDEN<br />DES ÖSTLICHEN KARAKORUM
 ::::
 
-:::: {.wrap-60 .align-center .break-before .break-after }
+:::: {.wrap-60 .align-center .caption .break-before .break-after }
 ![Schneewolke einer Lawine, die zwischen zwei Granitgipfeln auf den Bilaphond-Gletscher niedergeht.](Summer_000.jpg "Schneewolke einer Lawine, die zwischen zwei Granitgipfeln auf den Bilaphond-Gletscher niedergeht."){#b000}
 ::::
 
