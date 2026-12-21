@@ -1,4 +1,4 @@
-# Kapitel II
+## Kapitel II
 
 :::: { .fs-xs .justified } 
 Der Zoji La – Schneeverhältnisse im Gumber-Tal – In Tolti – Fruchtbarkeit des

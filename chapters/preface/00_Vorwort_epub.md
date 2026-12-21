@@ -5,50 +5,50 @@
 | Abbildung | Gegenüber Seite |
 |------------------|---:|
 | [Schneewolke einer Lawine auf dem Bilaphond-Gletscher.](ch001.xhtml#b000) | Titelbild |
-| [Instrumentenkuli aus dem Saltoro-Tal.](ch003.xhtml#b024) | 24 |
-| [Unser Khansamah mit Kulis auf dem Sher-pi-gang-Gletscher.](ch003.xhtml#b028) | 28 |
-| [Stirnfläche eines Firnlagers mit senkrechter Streifung im Gumber-Tal.](ch003.xhtml#b032) | 32 |
+| [Instrumentenkuli aus dem Saltoro-Tal.](ch005.xhtml#b024) | 24 |
+| [Unser Khansamah mit Kulis auf dem Sher-pi-gang-Gletscher.](ch005.xhtml#b028) | 28 |
+| [Stirnfläche eines Firnlagers mit senkrechter Streifung im Gumber-Tal.](ch006.xhtml#b032) | 32 |
 | [Senkrechter Querschnitt durch ein Firnlager im Gumber-Tal, dessen wagerechte Schichtung zeigend.](ch003.xhtml#b032a) | 32 |
-| [Überschreitung des Saltoro-Flusses auf einem Zak.](ch003.xhtml#b034) | 34 |
-| [Wazir Abdul Karim.](ch003.xhtml#b036)  | 36 |
-| [Lager auf einer Moräne des Tarim-Shehr-Gletschers.](ch003.xhtml#b038) | 38 |
-| [Auf einem Felsblock im Kondus-Nala.](ch003.xhtml#b038a) | 38 |
-| [Teil der Oase Chino im Saltoro-Tal.](ch003.xhtml#b040)  | 40 |
-| Saltoro-Tal und Oase Hulde | 46 |
-| Saltoro-Tal mit abwechselnden Schuttkegeln | 48 |
-| Durch Erosion entstandene Gebilde an einer Felswand im Saltoro-Tal | 50 |
-| Panorama des Sher-pi-gang und Dong Dong von Zogo aus | 52 |
-| Brücke über den Kondus-Fluß im Saltoro-Tal | 54 |
-| Dorf Karmading | 56 |
-| Zunge des Sher-pi-gang-Gletschers | 58 |
-| Auf der Höhe des Grates oberhalb Zogo | 58 |
-| Schafe und Ziegen auf dem Sher-pi-gang-Gletscher | 60 |
-| Zwischen den Eisgraten des Sher-pi-gang-Gletschers | 60 |
-| Tempel zu Tagas im Saltoro-Tal | 62 |
-| Pathanischer Lagerdiener mit einem Kinde | 62 |
-| Höhe einer steilen Seitenmoräne des Dong-Dong-Gletschers | 64 |
-| Lager auf einer Seitenmoräne nahe dem oberen Ende des Dong Dong | 64 |
-| Panorama der vier Quellarme des Sher-pi-gang-Gletschers | 66 |
-| Südwestwand des Massivs der Gipfel 35 und 36 am oberen Ende des Dong Dong | 68 |
-| Oberes Ende des Dong-Dong-Gletschers | 68 |
-| Eines der westlichen Firnbecken des Sher-pi-gang-Gletschers | 70 |
-| Teil des nordöstlichen Firnbeckens des Sher-pi-gang | 70 |
-| Durch den Fluß angeschnittener Schuttkegel im Hushe-Tal | 72 |
-| Anschnitt eines geschichteten Tonlagers im Hushe-Tal | 74 |
-| Eishöhle nahe dem Ende des Masherbrum-Gletschers | 76 |
-| Zunge des Kaberi-Gletschers mit Eishöhle | 78 |
-| Südwestwand des Masherbrum vom Quarzit-Lager aus | 80 |
-| Durchstieg durch die Schneewechte des Quarzit-Gipfels | 82 |
-| Auf dem Quarzit-Gipfel | 84 |
-| Crescent-Gletscher vom Gipfel des Mount Bullock Workman aus | 86 |
-| Khondokoro-Nala mit dem unteren Ende des Khondokoro-Gletschers | 90 |
-| Nördlicher Seitenarm des Khondokoro, Gletschertisch | 92 |
-| Nördliche und östliche Quellarme des Khondokoro-Gletschers | 94 |
-| Südostwand des Masherbrum vom Khondokoro-Gletscher aus | 98 |
-| Oase und Schuttkegel von Damsam vom Zusammenfluß des Kondus und Saltoro aus | 104 |
-| Senkrechter Anschnitt des Schuttkegels von Damsam, dessen Aufbau zeigend | 106 |
-| Frauen von Goma | 110 |
-| Unsere Besucherin im Goma-Lager | 110 |
+| [Überschreitung des Saltoro-Flusses auf einem Zak.](ch006.xhtml#b034) | 34 |
+| [Wazir Abdul Karim.](ch006.xhtml#b036)  | 36 |
+| [Lager auf einer Moräne des Tarim-Shehr-Gletschers.](ch006.xhtml#b038) | 38 |
+| [Auf einem Felsblock im Kondus-Nala.](ch006.xhtml#b038a) | 38 |
+| [Teil der Oase Chino im Saltoro-Tal.](ch006.xhtml#b040)  | 40 |
+| [Saltoro-Tal und Oase Hulde.](ch007.xhtml#b046)  | 46 |
+| [Saltoro-Tal mit abwechselnden Schuttkegeln.](ch007.xhtml#b048)   | 48 |
+| [Durch Erosion entstandene Gebilde an einer Felswand im Saltoro-Tal.](ch007.xhtml#b050) | 50 |
+| [Panorama des Sher-pi-gang und Dong Dong von Zogo aus.](ch007.xhtml#b052) | 52 |
+| [Brücke über den Kondus-Fluß im Saltoro-Tal.](ch007.xhtml#b054) | 54 |
+| [Dorf Karmading.](ch007.xhtml#b056) | 56 |
+| [Zunge des Sher-pi-gang-Gletschers.](ch008.xhtml#b058) | 58 |
+| [Auf der Höhe des Grates oberhalb Zogo.](ch008.xhtml#b058a) | 58 |
+| [Schafe und Ziegen auf dem Sher-pi-gang-Gletscher.](ch008.xhtml#b060) | 60 |
+| [Zwischen den Eisrücken des Sher-pi-gang-Gletschers.](ch008.xhtml#b060a)  | 60 |
+| [Tempel zu Tagas im Saltoro-Tal.](ch008.xhtml#b062) | 62 |
+| [Pathanischer Lagerdiener mit einem Kinde.](ch008.xhtml#b062a) | 62 |
+| [Höhe einer steilen Seitenmoräne des Dong-Dong-Gletschers.](ch008.xhtml#b064) | 64 |
+| [Lager auf einer Seitenmoräne nahe dem oberen Ende des Dong Dong.](ch008.xhtml#b064a) | 64 |
+| [Panorama der vier Quellarme des Sher-pi-gang-Gletschers.](ch008.xhtml#b066) | 66 |
+| [Südwestwand des Massivs der Gipfel 35 und 36 am oberen Ende des Dong Dong.](ch008.xhtml#b068) | 68 |
+| [Oberes Ende des Dong-Dong-Gletschers.](ch008.xhtml#b068a) | 68 |
+| [Eines der westlichen Firnbecken des Sher-pi-gang-Gletschers.](ch008.xhtml#b070) | 70 |
+| [Teil des nordöstlichen Firnbeckens des Sher-pi-gang.](ch008.xhtml#b070a) | 70 |
+| [Durch den Fluß angeschnittener Schuttkegel im Hushe-Tal.](ch009.xhtml#b072) | 72 |
+| [Anschnitt eines geschichteten Tonlagers im Hushe-Tal.](ch009.xhtml#b074) | 74 |
+| [Eishöhle nahe dem Ende des Masherbrum-Gletschers.](ch009.xhtml#b076) | 76 |
+| [Zunge des Kaberi-Gletschers mit Eishöhle.](ch009.xhtml#b078) | 78 |
+| [Südwestwand des Masherbrum vom Quarzit-Lager aus.](ch009.xhtml#b080)  | 80 |
+| [Durchstieg durch die Schneewechte des Quarzit-Gipfels.](ch009.xhtml#b082) | 82 |
+| [Auf dem Quarzit-Gipfel.](ch009.xhtml#b084) | 84 |
+| [Crescent-Gletscher vom Gipfel des Mount Bullock Workman aus.](ch009.xhtml#b086) | 86 |
+| [Khondokoro-Nala mit dem unteren Ende des Khondokoro-Gletschers.](ch010.xhtml#b090) | 90 |
+| [Nördlicher Seitenarm des Khondokoro, Gletschertisch.](ch010.xhtml#b092) | 92 |
+| [Nördliche und östliche Quellarme des Khondokoro-Gletscher.](ch010.xhtml#b094)  | 94 |
+| [Südostwand des Masherbrum vom Khondokoro-Gletscher aus.](ch010.xhtml#b098) | 98 |
+| [Oase und Schuttkegel von Damsam vom Zusammenfluß des Kondus und Saltoro aus.](ch011.xhtml#b104) | 104 |
+| [Senkrechter Anschnitt des Schuttkegels von Damsam, dessen Aufbau zeigend.](ch011.xhtml#b106) | 106 |
+| [Frauen von Goma.](ch011.xhtml#b110) | 110 |
+| [Unsere Besucherin im Goma-Lager.](ch011.xhtml#b110a) | 110 |
 | Lager auf dem Grat eines Felsvorsprunges am Gletscher des Gipfels 36 | 122 |
 | Ledge-Lager in 16.776 Fuß Höhe, nördlich der Einmündung des Tarim Shehr | 124 |
 | Telephotographie des Mount Ghent vom Ledge-Lager aus | 126 |
