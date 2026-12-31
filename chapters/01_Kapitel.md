@@ -10,11 +10,11 @@ CHOGOLISA UND ALING SOWIE DER ZUGEHÖRIGEN BECKEN<br /><br />
 ::: 
 
 ::: { .fs-xxs .align-center }
-Von
+VON
 :::
 
 ::: { .fs-l .align-center }
-William Hunter Workman, M.A., M.D.
+WILLIAM HUNTER WORKMAN, M.A., M.D.
 :::
 
 ::: { .fs-xs .align-center  .break-after}
