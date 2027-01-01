@@ -19,6 +19,7 @@ Südostseite der Mündung dieses Nala ins Hushe-Tal, so erblickt man durch die
 Lücke zwischen den kahlen Felswänden, die den Eingang zum Masherbrum-Nala hüten,
 den Masherbrum, der sich mehr als 15.000 Fuß über dem Beschauer auftürmt.
 
+:::: {#S89}
 Die Talsohle und der Fuß der Berghänge waren hier mit ungeheuren Blöcken und
 Platten eines ins Rosige spielenden braunen Granits übersät, die von den Höhen
 herabgestürzt waren und vermöge ihres warmen Farbentones und ihrer Größe im
@@ -44,6 +45,7 @@ auseinanderstanden. Im Saltoro-Tale sahen wir mächtige, würfelförmige Blöcke
 Biotitgranit mit zwölf und mehr Fuß Kantenlänge, die durch Verwitterung längs
 der Adern in Platten zersprengt wurden. In einzelnen Fällen gingen die Spalten
 durch den ganzen Block hindurch.
+::::
 
 Im Saltoro-Tale stießen wir auf einen Block von über 50 Fuß Durchmesser, der
 augenscheinlich dadurch in zwei Teile gespalten worden war, daß eine weiche,

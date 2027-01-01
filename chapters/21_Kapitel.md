@@ -1,9 +1,9 @@
 # Anhang
 
-## I. BEMERKUNGEN ÜBER DIE VON DER BULLOCK-WORKMANSCHEN EXPEDITION 1911–12 AUF DEM SIACHEN-GLETSCHER IM ÖSTLICHEN KARAKORUM GESAMMELTEN GESTEINSPROBEN.<br /><br />
+## I. BEMERKUNGEN ÜBER DIE VON DER BULLOCK-WORKMANSCHEN EXPEDITION 1911–12 AUF DEM SIACHEN-GLETSCHER IM ÖSTLICHEN KARAKORUM GESAMMELTEN GESTEINSPROBEN.<br />
 
 ::: { .align-center }
-VON W. CAMPBELL SMITH
+VON W. CAMPBELL SMITH<br /><br />
 :::
 
 
@@ -309,7 +309,7 @@ FANNY BULLOCK WORKMAN.
 ### DREIECKSNETZ DES SIACHEN-GLETSCHERS
 
 :::: {.wrap-100 .float-left .align-center .caption }
-![Dreiecksnetz des Siachen-Gletschers im Original](Summer_283.jpg "[Dreiecksnetz des Siachen-Gletschers im Original"){#b283}
+![Dreiecksnetz des Siachen-Gletschers im Original](Summer_283.jpg "Dreiecksnetz des Siachen-Gletschers im Original"){#b283}
 ::::
 
 *Maßstab 1 : 800.000 oder 7,89 englische Meilen auf den Zoll.*
@@ -426,15 +426,15 @@ FANNY BULLOCK WORKMAN.
 
 [^210]: [T. G. Longstaff, *Geographical Journal*, Bd. XXXV (1910), S. 635.]{.footnote }
 
-[^211]: [Man vergleiche die Angaben auf S. 227 und 228 dieses Bandes. — W. H. W.]{.footnote }
+[^211]: [Man vergleiche die Angaben auf [S. 227 und 228](#S227) dieses Bandes. — W. H. W.]{.footnote }
 
-[^212]: [Siehe S. 268.]{.footnote }
+[^212]: [Siehe [S. 268](#S268).]{.footnote }
 
-[^213]: [Siehe S. 89.]{.footnote }
+[^213]: [Siehe [S. 89](#S89).]{.footnote }
 
-[^214]: [ Anm. d. Übers. Im Druck steht »30 inches«. Bei der Ablesung eines Winkels am Nonius sind wohl 30 Bogensekunden gemeint.]{.footnote }
+[^214]: [Anm. d. Übers. Im Druck steht »30 inches«. Bei der Ablesung eines Winkels am Nonius sind wohl 30 Bogensekunden gemeint.]{.footnote }
 
-[^215]: [Anm. d. Übers. Die Vorlage gibt für Siachen Nr. 34 tatsächlich 83 Bogensekunden an. Da eine Bogenminute 60 Bogensekundenzählt, dürfte ein Druckfehler vorliegen. Die beabsichtigte Zahl ist ungewiß.
+[^215]: [Anm. d. Übers. Die Vorlage gibt für Siachen Nr. 34 tatsächlich 83 Bogensekunden an. Da eine Bogenminute 60 Bogensekunden zählt, dürfte ein Druckfehler vorliegen. Die beabsichtigte Zahl ist ungewiß.
 ]{.footnote }
 
 

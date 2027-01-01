@@ -37,7 +37,8 @@ Ostseite acht Meilen und mehr talabwärts, immerfort an Höhe und Masse zunehmen
 bis sie sich schließlich 150 bis 200 Fuß über den letzten weißen Eisstrom
 erhebt.
 
-Eine zweite große, hellfarbige Moräne, welche die Mitte des Gletschers einnimmt,
+:::: {#S268}
+[]{#S268}Eine zweite große, hellfarbige Moräne, welche die Mitte des Gletschers einnimmt,
 kommt vom Golden Throne herab, der das obere Ende des Kaberi im Nordwesten
 begrenzt. Außer Tonschiefern enthält diese Moräne Kalksteine von verschiedener
 Färbung, Breccien und einen feinkörnigen weißen Marmor in Platten mit glatten,
@@ -48,6 +49,7 @@ zum Baltoro hinabziehenden Moränen fand. Offenbar hat der Kalkstein am Aufbau
 dieses Massivs einen beträchtlichen Anteil. Wie groß dieser ist, muß künftiger
 Forschung vorbehalten bleiben. An der Südwand tritt auch dunkler Schiefer
 zutage.
+::::
 
 Unterhalb des Gletscherursprunges münden auf der Westseite mehrere Zuflüsse ein,
 die viel Moränenschutt mit sich führen. Wir haben diesen keiner näheren Prüfung

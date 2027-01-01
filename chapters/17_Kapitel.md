@@ -24,6 +24,7 @@ Bilaphond-Gletschers — Wirkungen des Druckes — Ali Bransa.
 
 ::: justified
 
+:::: {#S227}
 Das Ghyari-Nala, das gegenüber von Goma vom Saltoro-Tale in annähernd
 nordöstlicher Richtung (N. 30° O.) zum Bilaphond La hinaufführt, gehört seiner
 physiographischen Beschaffenheit nach dem im ersten Teile dieses Bandes
@@ -78,6 +79,7 @@ gleichmäßig verwittert bis zu diesen Moränen herab. Oberhalb der Linie, in de
 sie heute mit ihnen zusammentrifft, war sie nirgends unterschnitten, nirgends
 geschrammt. Man darf mithin mit Sicherheit schließen, daß der Gletscher seit
 langer Zeit keine merklich größere Eismasse besessen hat als gegenwärtig.
+::::
 
 :::: {.wrap-70 .align-center .caption }
 ![Granitmonolith an der Westseite des Bilaphond-Gletschers. Gletschertische.](Summer_228.jpg "Granitmonolith an der Westseite des Bilaphond-Gletschers. Gletschertische."){#b228}
